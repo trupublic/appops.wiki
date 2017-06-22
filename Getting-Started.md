@@ -18,6 +18,7 @@ This is implemented by LibraryServiceImpl class.
 ### @ServiceModule
 Let's you define a service with all it's bindings.
 This annotation allows you to define bindings with service interface verses what implementation you want to provide. 
+
 To illustrate, we'll start the Library service module class, it extends the AbsractModule class and overrides the configure() method , in that you will define bindings. Library service module class must be annotated with @ServiceModule
 
 
