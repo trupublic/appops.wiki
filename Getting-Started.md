@@ -36,6 +36,7 @@ public interface LibraryService {
 `
 
 ### Implement the Service class 
+`
 public interface LibraryServiceImpl implements LibraryService {
       public List<Book> getAllBooks(){
             ArrayList<Book> someBooks ;
@@ -43,16 +44,18 @@ public interface LibraryServiceImpl implements LibraryService {
             return someBooks ;
       }
 } 
+`
 ### Define service binding in module
 
-` public class LibraryModule extends AbstractModule {
+`
+public class LibraryModule extends AbstractModule {
 
       public void configure(){
           bind(LibraryService.class).to(LibraryServiceImpl.class);
       } 
 
-}`
-
+}
+`
 Lets you define a service with all it's bindings. You can bind multiple Services to their implementations in a single module. You can also have as many modules as you need in a single service project. This module is a straightforward google Guice module. So please refer to Guice documentation for more further details. 
 
 Once you are ready with this. All you need to do is package this project as a jar and add its dependency to the gims-ui project. 
