@@ -3,9 +3,11 @@ Let's understand the project structure.
 
 * The primary goals of appOps is to optimise development productivity without compromising performance of the project and to make thing overall simpler.
 * It is simple service architecture.
-* It is an maven multi module project which means multipe project are under in single project and when you build the top level project it builds all child project.
+* It is an maven multi module project which means multiple project are under in single project and when you build the top level project it builds all child project.
 * Your client browser connect to the web server which is appOps-infra-web and then web server interacts with app server and app server interacts with database.
-* We have to use few annotation:
+
+### We have to use few annotations:
+
 ### @Service
 You can define a service interface with multiple implementations.
 With the help of this annotation you can create your services by putting '@Service' annotation on your service interface
