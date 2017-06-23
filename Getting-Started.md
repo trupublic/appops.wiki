@@ -6,11 +6,11 @@
 * **Optimize productivity**
 The primary goal of AppOps is to optimize development productivity while retaining high performance of the backend and to make thing overall simpler. We intend to use instrumentation wherever possible to simply stuff such as using a generator to generate it's client TypeScript interface from a Java Service interface. 
 
-* ** Keep it simple ** 
+* **Keep it simple** 
 Our next goal is to keep backend development as simple as possible. DI frameworks such as Google Guice already provide simplified component / application development. As of now we bring on top a very simple service architecture that allows you to develop backend services in minutes and invoke them from client. 
 
-* ** Long life codebase ** 
-Our last goal is to make sure resulting application code base have  much longer life by guiding them into using best practices and patterns. Thus resulting in easy to maintain codebases
+* **Long life codebase** 
+Our last goal is to make sure resulting application code base have  much longer life by guiding them into using best practices and patterns. Thus resulting in easy to maintain codebases. Reusability of code also has a bearing on this goal thus AppOps strives to provide high level of reuse of user code developed. 
 
 ## Project structure 
 AppOps client projects are typically maven multi module projects consisting of multiple services. 
