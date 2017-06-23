@@ -16,7 +16,7 @@ One of the best features of maven is the Dependency Management .  While dealing 
 * appops-infra-scanner dependency  returns a set of classes or interfaces annotated with a particular annotation
 
 ### appops-infra-appserver Dependency
-* appops-infra-appserver dependency 
+* appops-infra-appserver dependency interacts with database .
 
 ### appops-infra-tsgenerator Dependency
 * appops-infra-tsgenerator generates typeScript code for all the @service , @JStype annotations  
