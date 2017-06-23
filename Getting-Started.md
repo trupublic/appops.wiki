@@ -3,7 +3,7 @@
 
 ## Goals
 
-* ** Optimize productivity **
+* **Optimize productivity**
 The primary goal of AppOps is to optimize development productivity while retaining high performance of the backend and to make thing overall simpler. We intend to use instrumentation wherever possible to simply stuff such as using a generator to generate it's client TypeScript interface from a Java Service interface. 
 
 * ** Keep it simple ** 
