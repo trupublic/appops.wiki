@@ -15,18 +15,18 @@ Our last goal is to make sure resulting application code base have  much longer 
 ## Project structure 
 AppOps client projects are typically maven multi module projects consisting of multiple service projects and one or more ui projects where your webserver along with client codebases such as Angular + Typescript + html + css code, reside. 
 
-###Step 1 - Create a maven multi module project
+### Step 1 - Create a maven multi module project
 We take an example of gims ( stands for Great information management system - available in this repo as a sample) 
 
-###Step 2 - Create a child web project
+### Step 2 - Create a child web project
 
 Once you have the parent project setup with packaging type of POM create a web project as a child. Lets call it gims-web. 
 
 Add all the following AppOps dependencies in this project. ( In a future release all the projects below will be available through a single dependency. For now you will need to add the dependencies separately. 
 
-###Step 3 - Now create as many service projects as you need. this helps you organise your code very easily by domain design. Service projects only need the following dependencies.
+### Step 3 - Now create as many service projects as you need. this helps you organise your code very easily by domain design. Service projects only need the following dependencies.
 
-###Step 4 - Now follow the steps below to define your services. 
+### Step 4 - Now follow the steps below to define your services. 
 
 ## Define a Service
 To illustrate, we'll build a Library service. it is an interface that becomes my service interface to be invoked from the client and Library service contain method declarations. This is implemented by LibraryServiceImpl class.
@@ -73,10 +73,10 @@ This is the interface client code will invoke using TypeScript or other client t
 `
 Lets you define a service with all it's bindings. You can bind multiple Services to their implementations in a single module. You can also have as many modules as you need in a single service project. This module is a straightforward google Guice module. So please refer to Guice documentation for more further details. 
 
-###Step 5 - Add the service as a dependency to the gims-ui
+### Step 5 - Add the service as a dependency to the gims-ui
 Once you are ready with this. All you need to do is package this project as a jar and add its dependency to the gims-ui project. 
 
-###Step 6 - Configure maven plugin's to help generate typescript client interfaces for your project. As shown below
+### Step 6 - Configure maven plugin's to help generate typescript client interfaces for your project. As shown below
 
 Please note the path elements in the plugin configuration. This is where you might struggle a bit so please pay attention. 
 
