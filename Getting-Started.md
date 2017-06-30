@@ -85,7 +85,7 @@ Once properly configured you will be able to run the ts goal and bingo - it will
 
 You can also take help of the Http.d.ts file from us to seamlessly invoke these interfaces from the client side. We also have gwt binding that we are using with our internal projects. Let us know if you need those. 
 
-You can reach me through my wonderful business at www.ainosoft.com . Just use the messaging feature and send me a message with subject of AppOps support needed. I shall be happy to help. 
+You can reach me through my wonderful business at www.ainosoft.com or mail me at debasish [@] ainosoft.com. Just use the messaging feature and send me a message with subject of AppOps support needed. I shall be happy to help. 
 
 Pull requests are more then welcome. Please fork and send me PR as you please against the nightly. I will be happy to review and merge as feasible. 
 
