@@ -21,9 +21,11 @@ To illustrate, we'll build a Library service. it is an interface that becomes my
 ### Design your service interface
 This is the interface client code will invoke using TypeScript or other client technologies e.g.
 
-` public interface LibraryService {
+` 
+public interface LibraryService {
       public List<Book> getAllBooks() ;
 } 
+
 `
 
 ### Add @Service annotation
@@ -36,6 +38,7 @@ public interface LibraryService {
 `
 
 ### Implement the Service class 
+
 `
 public interface LibraryServiceImpl implements LibraryService {
       public List<Book> getAllBooks(){
