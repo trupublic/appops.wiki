@@ -24,14 +24,14 @@ Once you have the parent project setup with packaging type of POM create a web p
 
 Add all the following AppOps dependencies in this project. ( In a future release all the projects below will be available through a single dependency. For now you will need to add the dependencies separately. 
 
-### Step 3 - Now create as many service projects as you need. this helps you organise your code very easily by domain design. Service projects only need the following dependencies.
+### Step 3 - Create as many service projects as you need 
+
+This helps you organise your code very easily by domain design. Service projects only need the following dependencies.
 
 ### Step 4 - Now follow the steps below to define your services. 
 
 ## Define a Service
 To illustrate, we'll build a Library service. it is an interface that becomes my service interface to be invoked from the client and Library service contain method declarations. This is implemented by LibraryServiceImpl class.
-
-***
 
 ### Design your service interface
 This is the interface client code will invoke using TypeScript or other client technologies e.g.
@@ -71,6 +71,7 @@ This is the interface client code will invoke using TypeScript or other client t
       } 
     }
 `
+
 Lets you define a service with all it's bindings. You can bind multiple Services to their implementations in a single module. You can also have as many modules as you need in a single service project. This module is a straightforward google Guice module. So please refer to Guice documentation for more further details. 
 
 ### Step 5 - Add the service as a dependency to the gims-ui
