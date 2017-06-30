@@ -85,17 +85,19 @@ Once properly configured you will be able to run the ts goal and bingo - it will
 
 You can also take help of the Http.d.ts file from us to seamlessly invoke these interfaces from the client side. We also have gwt binding that we are using with our internal projects. Let us know if you need those. 
 
-You can reach me through my wonderful business at www.ainosoft.com or mail me at debasish [@] ainosoft.com. Just use the messaging feature and send me a message with subject of AppOps support needed. I shall be happy to help. 
+You can reach me through my business website www.ainosoft.com or mail me at debasish [@] ainosoft.com. Just use the messaging feature on the site and send me a message with subject of AppOps support needed. I shall be happy to help. 
 
 Pull requests are more then welcome. Please fork and send me PR as you please against the nightly. I will be happy to review and merge as feasible. 
 
 If you have any special requirements I will be happy to build it for you. Just get in touch. 
 
-Do some benchmarking on the method invocation cycle. You will be pleasantly surprised at the performance of the framework. We have been able to send more than 20k responses within 100ms using an i5 / windows configuration. On linux boxes this number should be well under 60 milliseconds. 
+Do some benchmarking on the method invocation cycle. You will be pleasantly surprised at the performance of the framework. We have been able to fetch more then 20k of data in a single call within 100ms using an i5 / windows configuration. On linux boxes this number should be well under 60 milliseconds. 
 
 Let me know what you think and feel free to create issues and tag me . 
 
 Wish you a great time using AppOps. I shall be happy to have your contributions. 
+
+Once your services are defined you can generate TypeScript contracts for your service automatically and invoke them through simple annotations. Refer to generating TypeScript Contracts page for more details. 
 
 
 
