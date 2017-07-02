@@ -1,4 +1,4 @@
-=====
+#+BEGIN_EXAMPLE
 public class Library{
 
      public void someMethod(String test){
@@ -6,7 +6,5 @@ public class Library{
      }
 
 }
+#+END_EXAMPLE
 
-
-
-=====
