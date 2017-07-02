@@ -1,0 +1,12 @@
+=====
+public class Library{
+
+     public void someMethod(String test){
+         System.out.println("Testing code formatting in Org-mode");
+     }
+
+}
+
+
+
+=====
